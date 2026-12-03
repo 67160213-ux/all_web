@@ -180,32 +180,6 @@ const PROJECTS = [
     `
   },
   {
-    id: 'project-cv',
-    folder: 'Project_CV',
-    title: 'Answer Sheet OCR & AI',
-    subtitle: 'ระบบตรวจกระดาษคำตอบลายมือ A-Z',
-    path: './Project_CV/index.html',
-    repoUrl: 'https://github.com/67160213-ux/Project_CV',
-    category: 'ai',
-    modeLabel: '👁️ Deep Learning',
-    accent: '#8367C7',
-    softBg: '#EFE9FF',
-    description:
-      'ระบบสแกนและตรวจกระดาษคำตอบอัตโนมัติ 20×20 ช่อง ด้วย 2D Mesh Warp และ Super-Ensemble CNN ความแม่นยำสูงถึง 95.35% ประหยัดเวลาได้ 98.6%',
-    tags: ['PyTorch', 'OpenCV', 'CNN Ensemble', 'CUDA'],
-    mascotComment:
-      'สายตาเฉียบคมระดับ 95.35%! 🔍📝 สแกนกระดาษคำตอบ 5,200 ช่องเสร็จไวปรู๊ดปร๊าดด้วย Computer Vision!',
-    iconSvg: `
-      <svg viewBox="0 0 48 48" fill="none">
-        <rect x="10" y="8" width="28" height="32" rx="6" fill="#8367C7" stroke="#3D314A" stroke-width="2.6"/>
-        <rect x="15" y="14" width="7" height="7" rx="2" fill="#FFFDF8"/>
-        <rect x="26" y="14" width="7" height="7" rx="2" fill="#FFCA3A"/>
-        <rect x="15" y="25" width="7" height="7" rx="2" fill="#57CC99"/>
-        <rect x="26" y="25" width="7" height="7" rx="2" fill="#FFFDF8"/>
-      </svg>
-    `
-  },
-  {
     id: 'ufo-side',
     folder: 'Ufo_side',
     title: 'UFO Sightings Forecast',

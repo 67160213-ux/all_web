@@ -142,21 +142,6 @@ jobs:
                   "run_cmd": "git clone https://github.com/67160213-ux/Second-Hand-Marketplace-Platform.git\ncd Second-Hand-Marketplace-Platform\ndocker compose up -d"
               },
               {
-                  "folder": "Project_CV",
-                  "title": "Automated Answer Sheet OCR & Evaluation System",
-                  "badge": "👁️ PyTorch + OpenCV Deep Learning (95.35% Accuracy)",
-                  "repo": "https://github.com/67160213-ux/Project_CV",
-                  "live": "",
-                  "accent": "#8367C7",
-                  "summary": "ระบบสแกนและตรวจกระดาษคำตอบลายมือภาษาอังกฤษ A–Z แบบตาราง 20×20 ช่องอัตโนมัติ ด้วย 2D Mesh Warp และสถาปัตยกรรม Super-Ensemble CNN แม่นยำสูงถึง 95.35% จากการทดสอบจริง 5,200 ช่อง",
-                  "highlights": [
-                      "ดัดภาพกระดาษคำตอบที่บิดเบี้ยวให้ตรงเป๊ะด้วยเทคนิค 2D Perspective & Mesh Warping",
-                      "ผสานพลังโมเดล Super-Ensemble CNN บน PyTorch + CUDA ช่วยลดเวลาตรวจลงได้ถึง 98.6%",
-                      "รองรับการประมวลผลแบบกลุ่ม (Batch Processing) และส่งออกผลลัพธ์คะแนนอัตโนมัติ"
-                  ],
-                  "run_cmd": "git clone https://github.com/67160213-ux/Project_CV.git\ncd Project_CV\npip install -r requirements.txt\npython scan_and_predict.py"
-              },
-              {
                   "folder": "Ufo_side",
                   "title": "UFO Sightings Forecasting & Data Science",
                   "badge": "🛸 Python + Streamlit + Machine Learning Time-Series",

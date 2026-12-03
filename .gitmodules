@@ -14,10 +14,6 @@
 	path = hello-python
 	url = https://github.com/67160213-ux/hello-python.git
 	branch = main
-[submodule "Project_CV"]
-	path = Project_CV
-	url = https://github.com/67160213-ux/Project_CV.git
-	branch = main
 [submodule "punisa"]
 	path = punisa
 	url = https://github.com/67160213-ux/Bann_Punisa.git
