@@ -1,0 +1,36 @@
+[submodule "DiaHero"]
+	path = DiaHero
+	url = https://github.com/67160213-ux/DiaHero.git
+	branch = Prem
+[submodule "Event-Feedback-Intelligence"]
+	path = Event-Feedback-Intelligence
+	url = https://github.com/67160213-ux/Event-Feedback-Intelligence.git
+	branch = master
+[submodule "food_every_where"]
+	path = food_every_where
+	url = https://github.com/67160213-ux/kin_rai_dee.git
+	branch = main
+[submodule "hello-python"]
+	path = hello-python
+	url = https://github.com/67160213-ux/hello-python.git
+	branch = main
+[submodule "Project_CV"]
+	path = Project_CV
+	url = https://github.com/67160213-ux/Project_CV.git
+	branch = main
+[submodule "punisa"]
+	path = punisa
+	url = https://github.com/67160213-ux/Bann_Punisa.git
+	branch = master
+[submodule "Second-Hand Marketplace Platform"]
+	path = Second-Hand Marketplace Platform
+	url = https://github.com/67160213-ux/Second-Hand-Marketplace-Platform.git
+	branch = main
+[submodule "Ufo_side"]
+	path = Ufo_side
+	url = https://github.com/67160213-ux/Ufo_side.git
+	branch = main
+[submodule "webdev-actions-lab"]
+	path = webdev-actions-lab
+	url = https://github.com/67160213-ux/webdev-actions-lab.git
+	branch = main
