@@ -94,7 +94,16 @@ jobs:
             ) || echo "Skipping Vite build for DiaHero, fallback showcase will be generated."
           fi
 
-          # 7. Generate kawaii showcase index.html for full-stack / Python / ML projects
+          # 7. Copy static GitHub Pages versions (gh-pages/) of full-stack projects
+          for f in "Event-Feedback-Intelligence" "punisa" "Second-Hand Marketplace Platform" "Ufo_side"; do
+            if [ -f "$f/gh-pages/index.html" ]; then
+              mkdir -p "$DIST/$f"
+              cp -r "$f/gh-pages/." "$DIST/$f/"
+              echo "Copied static gh-pages build for: $f"
+            fi
+          done
+
+          # 8. Generate kawaii showcase index.html for full-stack / Python / ML projects
           #    that require a backend server or GPU runtime, ensuring zero 404 links!
           python3 - <<'PY'
           import html
