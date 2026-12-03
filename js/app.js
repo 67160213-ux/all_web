@@ -113,14 +113,14 @@ const PROJECTS = [
     path: './Event-Feedback-Intelligence/index.html',
     repoUrl: 'https://github.com/67160213-ux/Event-Feedback-Intelligence',
     category: 'ai',
-    modeLabel: '🎯 Interactive Deck',
+    modeLabel: '🎯 Full-Stack AI',
     accent: '#B892FF',
     softBg: '#F2EBFF',
     description:
-      'แพลตฟอร์มประเมินผลกิจกรรมผ่าน QR Code พร้อมระบบ Typhoon AI สรุปอินไซต์จากคำติชมผู้ร่วมงานโดยอัตโนมัติ เปิดชมสไลด์อินเทอร์แอคทีฟได้ทันที!',
+      'แพลตฟอร์มประเมินผลความพึงพอใจกิจกรรมผ่าน QR Code พร้อมแดชบอร์ดและระบบ Typhoon AI วิเคราะห์สรุปอินไซต์จากผู้เข้าร่วมงานโดยอัตโนมัติ',
     tags: ['Next.js 16', 'Typhoon AI', 'Prisma', 'Supabase'],
     mascotComment:
-      'โปรเจกต์นี้ใช้ AI ช่วยสรุปฟีดแบ็กคนเข้างานแบบฉลาดสุดๆ 🎯 กดเปิดดู Interactive Presentation และลิงก์เว็บจริงได้เลย!',
+      'โปรเจกต์นี้สแกน QR ประเมินผลแล้วให้ AI ช่วยสรุปฟีดแบ็กคนเข้างานแบบฉลาดสุดๆ 🎯 กดเข้าไปดูรายละเอียดและเปิดเว็บจริงได้เลย!',
     iconSvg: `
       <svg viewBox="0 0 48 48" fill="none">
         <rect x="8" y="9" width="32" height="25" rx="8" fill="#B892FF" stroke="#3D314A" stroke-width="2.6"/>

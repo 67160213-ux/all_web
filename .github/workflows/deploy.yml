@@ -66,14 +66,7 @@ jobs:
             cp -r hello-python/_site/* "$DIST/hello-python/"
           fi
 
-          # 4. Copy interactive slide deck: Event-Feedback-Intelligence
-          if [ -f "Event-Feedback-Intelligence/presentation.html" ]; then
-            mkdir -p "$DIST/Event-Feedback-Intelligence"
-            cp "Event-Feedback-Intelligence/presentation.html" "$DIST/Event-Feedback-Intelligence/index.html"
-            cp "Event-Feedback-Intelligence/presentation.html" "$DIST/Event-Feedback-Intelligence/presentation.html"
-          fi
-
-          # 5. Build Vite React frontend: food_every_where (Kin Rai Dee Bangsaen)
+          # 4. Build Vite React frontend: food_every_where (Kin Rai Dee Bangsaen)
           if [ -f "food_every_where/frontend/package.json" ]; then
             (
               cd food_every_where/frontend
@@ -111,6 +104,21 @@ jobs:
 
           dist = Path("_site_dist")
           projects_meta = [
+              {
+                  "folder": "Event-Feedback-Intelligence",
+                  "title": "Event Feedback Intelligence 🎯",
+                  "badge": "🎯 Full-Stack Next.js + Supabase + Typhoon AI",
+                  "repo": "https://github.com/67160213-ux/Event-Feedback-Intelligence",
+                  "live": "https://sub-test-git-main-natakorn1.vercel.app/",
+                  "accent": "#B892FF",
+                  "summary": "ระบบจัดทำและประเมินผลความพึงพอใจของการจัดกิจกรรมผ่าน QR Code พร้อม Dashboard แสดงผลข้อมูลเชิงลึกและระบบ Typhoon AI (LLM) วิเคราะห์สรุปผลคำติชมของผู้เข้าร่วมงานโดยอัตโนมัติ",
+                  "highlights": [
+                      "สร้างฟอร์มประเมินผลพร้อม QR Code สำหรับสแกนผ่านมือถือได้ทันที และ Dashboard สรุปสถิติแบบเรียลไทม์",
+                      "เชื่อมต่อกับ Typhoon AI วิเคราะห์และสรุป Insights จากความคิดเห็นของผู้เข้าร่วมงานอัตโนมัติ",
+                      "ระบบยืนยันตัวตนปลอดภัยด้วย Bcrypt + JWT (jose) เชื่อมต่อฐานข้อมูลคลาวด์ PostgreSQL (Supabase) ผ่าน Prisma ORM"
+                  ],
+                  "run_cmd": "git clone https://github.com/67160213-ux/Event-Feedback-Intelligence.git\ncd Event-Feedback-Intelligence\nnpm install\nnpx prisma generate && npm run dev"
+              },
               {
                   "folder": "punisa",
                   "title": "Baan Punisa Resident (บ้านภูณิศา เรสซิเดนท์)",
@@ -188,6 +196,10 @@ jobs:
                   continue
 
               bullets = "".join(f"<li>{html.escape(h)}</li>" for h in item["highlights"])
+              live_btn = ""
+              if item.get("live"):
+                  live_btn = f"""<a class="btn btn-primary" href="{html.escape(item["live"])}" target="_blank" rel="noopener noreferrer">🚀 เปิดเข้าใช้งานเว็บจริง (Live App) ➜</a>"""
+              repo_btn_class = "btn-secondary" if item.get("live") else "btn-primary"
               page_html = f"""<!DOCTYPE html>
           <html lang="th">
           <head>
@@ -252,7 +264,8 @@ jobs:
                 <h2>🚀 วิธีรันโปรเจกต์แบบเต็มระบบ (Full-Stack / Local Runtime)</h2>
                 <pre><code>{html.escape(item["run_cmd"])}</code></pre>
                 <div class="actions">
-                  <a class="btn btn-primary" href="{html.escape(item["repo"])}" target="_blank" rel="noopener noreferrer">
+                  {live_btn}
+                  <a class="btn {repo_btn_class}" href="{html.escape(item["repo"])}" target="_blank" rel="noopener noreferrer">
                     เปิดซอร์สโค้ดเต็มบน GitHub ➜
                   </a>
                   <a class="btn btn-secondary" href="../index.html">กลับไปเลือกโปรเจกต์อื่น</a>
